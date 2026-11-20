@@ -2,14 +2,25 @@
   "name": "be",
   "version": "1.0.50",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "bun run test:robot",
+    "test:robot": "uv run robot tests",
+    "lint": "eslint .",
+    "format": "prettier --write src tooling '*.mjs' package.json",
+    "check": "prettier --check src tooling '*.mjs' package.json",
     "dev": "bun run --watch src/index.ts"
   },
   "dependencies": {
-    "elysia": "latest"
+    "elysia": "latest",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "bun-types": "latest"
+    "@eslint/js": "^10.0.1",
+    "bun-types": "latest",
+    "eslint": "^10.15.0",
+    "jest": "^30.5.2",
+    "prettier": "3.10.1",
+    "supertest": "^7.3.2",
+    "typescript-eslint": "^8.73.0"
   },
   "module": "src/index.js"
 }

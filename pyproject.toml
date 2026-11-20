@@ -1,0 +1,8 @@
+[project]
+name = "be-robot-tests"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["robotframework>=7.0", "robotframework-requests>=0.9"]
+
+[tool.uv]
+package = false

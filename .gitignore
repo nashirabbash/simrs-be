@@ -7,6 +7,11 @@
 
 # testing
 /coverage
+/.venv/
+__pycache__/
+/log.html
+/output.xml
+/report.html
 
 # next.js
 /.next/
@@ -25,6 +30,9 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
+.env
+.env.*
+!.env.example
 .env.local
 .env.development.local
 .env.test.local

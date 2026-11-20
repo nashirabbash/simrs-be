@@ -1,15 +1,19 @@
 # Elysia with Bun runtime
 
-## Getting Started
-To get started with this template, simply paste this command into your terminal:
-```bash
-bun create elysia ./elysia-example
-```
-
 ## Development
-To start the development server run:
+
+Start the API:
+
 ```bash
 bun run dev
 ```
 
-Open http://localhost:3000/ with your browser to see the result.
+## Robot Framework tests
+
+Install [uv](https://docs.astral.sh/uv/) and run:
+
+```bash
+bun run test:robot
+```
+
+The tests expect the API at `http://localhost:3000/`. Start it in another terminal first.
